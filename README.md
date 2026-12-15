@@ -1,5 +1,8 @@
 # AA3 · Aplicació isomòrfica (Next.js)
 
+- **Aplicació desplegada (Vercel):** https://a3-isomorphic.vercel.app
+- **Codi font (GitHub):** https://github.com/adil-zero-one/a3-isomorphic
+
 Llista de tasques que demostra una aplicació **isomòrfica**: el mateix codi JavaScript/TypeScript
 s'executa al **servidor** (SSR) i al **navegador** (hidratació).
 
@@ -18,5 +21,5 @@ npm run build && npm start   # producció
 ```
 
 ## Desplegament
-Vercel / Render / Railway: importar el repositori de GitHub (detecta Next.js sol; build `npm run build`, start `npm start`).
+Desplegat a **Vercel** (https://a3-isomorphic.vercel.app) a partir d'aquest repositori de GitHub: detecta Next.js sol (build `npm run build`). Cada `git push` a `main` redesplega automàticament.
 Nota: les dades estan en memòria (es perden en reiniciar el servidor); suficient per a la demo.
